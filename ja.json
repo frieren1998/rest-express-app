@@ -1,0 +1,104 @@
+{
+  "app": {
+    "title": "パーソナルカレンダー",
+    "currentLanguage": "JP"
+  },
+  "calendar": {
+    "previousMonth": "前の月",
+    "nextMonth": "次の月",
+    "today": "今日"
+  },
+  "tasks": {
+    "title": "タスク",
+    "addTask": "タスクを追加",
+    "editTask": "タスクを編集",
+    "deleteTask": "タスクを削除",
+    "taskTitle": "タスク名",
+    "description": "説明",
+    "priority": "優先度",
+    "category": "カテゴリー",
+    "completed": "完了",
+    "enterTaskTitle": "タスク名を入力...",
+    "addDescription": "説明を追加...",
+    "priorities": {
+      "low": "低",
+      "medium": "中",
+      "high": "高"
+    },
+    "categories": {
+      "work": "仕事",
+      "personal": "個人",
+      "health": "健康",
+      "other": "その他"
+    }
+  },
+  "events": {
+    "title": "イベント",
+    "addEvent": "イベントを追加",
+    "editEvent": "イベントを編集",
+    "deleteEvent": "イベントを削除",
+    "eventTitle": "イベント名",
+    "description": "説明",
+    "startTime": "開始時間",
+    "endTime": "終了時間",
+    "location": "場所",
+    "category": "カテゴリー",
+    "enterEventTitle": "イベント名を入力...",
+    "addDescription": "説明を追加...",
+    "addLocation": "場所を追加...",
+    "categories": {
+      "work": "仕事",
+      "personal": "個人",
+      "health": "健康",
+      "social": "社会",
+      "other": "その他"
+    }
+  },
+  "notes": {
+    "title": "メモ",
+    "save": "保存",
+    "placeholder": "この日のメモを追加...",
+    "lastSaved": "最終保存",
+    "saving": "保存中...",
+    "saved": "保存済み",
+    "autoSave": "自動保存"
+  },
+  "dayOff": {
+    "label": "休日",
+    "mark": "休日としてマーク",
+    "unmark": "休日を解除"
+  },
+  "common": {
+    "cancel": "キャンセル",
+    "save": "保存",
+    "delete": "削除",
+    "edit": "編集",
+    "close": "閉じる",
+    "loading": "読み込み中...",
+    "error": "エラー",
+    "success": "成功"
+  },
+  "days": {
+    "monday": "月曜日",
+    "tuesday": "火曜日",
+    "wednesday": "水曜日",
+    "thursday": "木曜日",
+    "friday": "Friday",
+    "saturday": "土曜日",
+    "sunday": "日曜日"
+  },
+  "months": {
+    "january": "1月",
+    "february": "2月",
+    "march": "3月",
+    "april": "4月",
+    "may": "5月",
+    "june": "6月",
+    "july": "7月",
+    "august": "8月",
+    "september": "9月",
+    "october": "10月",
+    "november": "11月",
+    "december": "12月"
+  }
+}
